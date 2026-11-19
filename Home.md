@@ -1,5 +1,8 @@
 Welcome to the Train's Tweaks wiki!
 
+This mod is a compilation (and port to multi-platform) of several of my previous tweak mods, other tweaks I've found myself wanting while making modpacks, and user requests.
+For a config menu, use the Configured mod. I recommended restarting the game after changing any config option.
+
 All features and notes on their compatibility with other mods:
 
 | Feature          | Description                                                                                                                                                                                                                                                                                                                                                                                                                                             | Enabled by default?             | Compatibility notes                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
