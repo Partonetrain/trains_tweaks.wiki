@@ -1,5 +1,3 @@
-# About the SpawnsWith feature
-
 If the SpawnsWith feature and "Generic Mob Tables" option are enabled, mobs in the [`trains_tweaks:rolls_generic_equipment` tag](https://github.com/Partonetrain/trains_tweaks/blob/1.21.1/common/src/main/resources/data/trains_tweaks/tags/entity_type/rolls_generic_equipment.json) will roll the [`trains_tweaks:equipment/generic` loot table](https://github.com/Partonetrain/trains_tweaks/blob/1.21.1/common/src/main/resources/data/trains_tweaks/loot_table/equipment/generic.json) after spawning.
 From here, equipment that is rolled will be equipped on the mob. The loot table is rolled with the [local difficulty](https://minecraft.wiki/w/Difficulty#Regional_difficulty) where the mob is spawning as the luck value, making it possible for different rates on different difficulties (using "bonus_rolls" and "quality" fields).
 
